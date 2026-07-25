@@ -1,4 +1,4 @@
-package tahap3io;
+package miniKasir.src.main.java.com.belajar.minikasir.service;
 
 import java.io.BufferedReader;
 import java.io.FileReader;

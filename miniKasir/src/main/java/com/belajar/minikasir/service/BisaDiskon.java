@@ -1,4 +1,4 @@
-package tahap2oop;
+package miniKasir.src.main.java.com.belajar.minikasir.service;
 
 /**
  * BisaDiskon

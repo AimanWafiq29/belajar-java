@@ -1,5 +1,7 @@
 package tahap2oop;
 
+import miniKasir.src.main.java.com.belajar.minikasir.service.BisaDibayar;
+
 /**
  * Lesson12
  */

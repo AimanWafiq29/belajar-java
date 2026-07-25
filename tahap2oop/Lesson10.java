@@ -1,6 +1,6 @@
 package tahap2oop;
 
-import exception.StokHabisException;
+import miniKasir.src.main.java.com.belajar.minikasir.exception.StokHabisException;
 
 public class Lesson10 {
     public static void main(String[] args) {

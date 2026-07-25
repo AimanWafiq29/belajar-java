@@ -1,4 +1,4 @@
-package tahap2oop;
+package miniKasir.src.main.java.com.belajar.minikasir.model;
 
 public class Produk {
 
@@ -58,7 +58,7 @@ public class Produk {
         this.kategori = kategori;
     }
 
-    void tampilkanInfo() {
+    public void tampilkanInfo() {
         System.out
                 .println(this.nama + " - Rp." + this.harga + " - stok: " + this.stok + " - kategori: " + this.kategori);
     }

@@ -1,7 +1,9 @@
-package tahap2oop;
+package miniKasir.src.main.java.com.belajar.minikasir.service;
 
 import java.util.ArrayList;
 import java.util.List;
+
+import miniKasir.src.main.java.com.belajar.minikasir.model.Produk;
 
 public class Transaksi implements BisaDibayar, BisaDiskon {
 
